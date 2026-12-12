@@ -11,6 +11,7 @@ Static site for kiwimoto72.com: a single hand-written homepage plus a small mark
 - Netlify builds with `python scripts/build.py` and publishes `dist/`.
 - Work on a branch, never directly on `main`. The owner reviews the Netlify deploy preview and merges.
 - One exception: the scheduled YouTube workflow (`.github/workflows/update-videos.yml`) commits and pushes directly to `main`. This is intentional. It only rewrites the video block in root `index.html`, so new videos go live without a manual merge. Don't change it to open pull requests.
+- GitHub ruleset "protect main" is active on `main`. It blocks force pushes and deleting the branch, with no bypass. It does not require pull requests, so GitHub won't stop a direct push. The branch rule above is the only control, so follow it.
 
 ## Brand rules
 
